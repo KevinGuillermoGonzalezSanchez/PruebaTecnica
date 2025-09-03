@@ -19,7 +19,7 @@ namespace PruebaTecnica
             int segundoMayor = ordenados[ordenados.Count - 2]; 
 
             return (segundoMayor, segundoMenor);
-        }
+        }     
 
     }
 }
